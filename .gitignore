@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime outputs
+runs/
+result/
+logs/
+*.log
+*.tmp
+
+# Build outputs
+build/
+dist/
+*.spec
+
+# Large ML/data artifacts
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.weights
+*.npy
+*.npz
+dataset/
+datasets/
+VOCdevkit/
+
+# Archives and videos
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.mp4
+*.avi
+*.mov

@@ -1,0 +1,14 @@
+PyQt5
+numpy
+opencv-python
+Pillow
+PyYAML
+requests
+tqdm
+pandas
+matplotlib
+seaborn
+scipy
+torch
+torchvision
+psycopg2-binary

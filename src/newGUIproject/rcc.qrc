@@ -1,0 +1,27 @@
+<RCC>
+  <qresource prefix="img">
+    <file>icon/IMG_202310222887_200x172-removebg-preview.png</file>
+    <file>icon/IMG_202310146030_80x80.png</file>
+    <file>icon/button-off.png</file>
+    <file>icon/button-on.png</file>
+    <file>icon/还原.png</file>
+    <file>icon/关闭.png</file>
+    <file>icon/最大化.png</file>
+    <file>icon/最小化.png</file>
+    <file>icon/IMG_202310119564_60x59.png</file>
+    <file>icon/暂停.png</file>
+    <file>icon/终止.png</file>
+    <file>icon/运行.png</file>
+    <file>icon/IMG_202310118366_60x60.png</file>
+    <file>icon/IMG_202310114728_60x60.png</file>
+    <file>icon/摄像头关.png</file>
+    <file>icon/0b9d1e4a-0cd9-4be5-8898-52af55a69eb4_201x201_211x211.png</file>
+    <file>icon/R-C (1)_199x200.png</file>
+    <file>icon/780_70x70.png</file>
+    <file>icon/R-C_50x50.png</file>
+    <file>icon/R-C (1)_55x55_93x93.png</file>
+    <file>icon/drone_241x241_196x196.png</file>
+    <file>icon/R-C (1)_55x55.png</file>
+    <file>icon/drone_241x241.png</file>
+  </qresource>
+</RCC>
